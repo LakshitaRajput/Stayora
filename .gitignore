@@ -1,4 +1,4 @@
 .env
 node_modules/
-local-stayora-backup/
+stayora-backup/
 mongodb-backup/

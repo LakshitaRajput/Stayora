@@ -70,12 +70,14 @@
         <h5 class="card-title">@<%= review.author ? review.author.username : "Anonymous" %></h5>
         <p class="starability-result card-text" data-rating="<%= review.rating %>"></p>
         <p class="card-text"><%= review.comment %></p>                 
+        <% if(currUser && review.author && review.author._id.toString() === currUser._id.toString()) { %>
         <form class="mb-3" method="POST" action="/listings/<%= listing.id %>/reviews/<%= review.id %>?_method=DELETE">
-                    <button class="btn btn-sm btn-dark">Delete</button>
-                </form>
-            </div>
-        </div>
-        <% } %>              
+            <button class="btn btn-sm btn-dark">Delete</button>
+        </form>
+        <% } %>
+    </div>
+</div>
+<% } %>              
     </div>
     <% } %>
 </div>
