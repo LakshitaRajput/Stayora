@@ -22,6 +22,7 @@ body {
 .f-info-links a{
     text-decoration: none;
     color: #222222;
+    margin-right: 10px;
 }
 .f-info-links a:hover{
     text-decoration: underline;
